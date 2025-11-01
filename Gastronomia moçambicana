@@ -1,0 +1,521 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gastronomia Moçambicana</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1>Restaurante Gastronomia Moçambicana</h1>
+            <nav>
+                <a href="index.html" class="active">Início</a>
+                <a href="menu.html">Menu</a>
+                <a href="reservas.html">Reservas</a>
+                <a href="historia.html">História</a>
+                <a href="equipe.html">Equipe</a>
+            </nav>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="container">
+            <h2>Bem-vindo ao sabor autêntico de Moçambique!</h2>
+            <p>Descubra os sabores únicos da culinária tradicional moçambicana</p>
+            <a href="reservas.html" class="btn">Faça sua reserva</a>
+        </div>
+    </section>
+
+    <section class="destaques">
+        <div class="container">
+            <h2>Pratos em Destaque</h2>
+            <div class="pratos-grid">
+                <div class="prato-card">
+                    <h3>Matapa</h3>
+                    <p>Prato tradicional com folhas de mandioca, camarão e amendoim</p>
+                    <span class="preco">300 MZN</span>
+                </div>
+                <div class="prato-card">
+                    <h3>Frango à Zambeziana</h3>
+                    <p>Frango grelhado com molho de limão e alho</p>
+                    <span class="preco">450 MZN</span>
+                </div>
+                <div class="prato-card">
+                    <h3>Camarão Grelhado</h3>
+                    <p>Camarões frescos grelhados com especiarias</p>
+                    <span class="preco">600 MZN</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="info">
+        <div class="container">
+            <div class="info-grid">
+                <div class="info-item">
+                    <h3>Horário de Funcionamento</h3>
+                    <p>Segunda a Sábado: 11h - 22h</p>
+                    <p>Domingo: 12h - 20h</p>
+                </div>
+                <div class="info-item">
+                    <h3>Localização</h3>
+                    <p>Av. 25 de Setembro, Nampula</p>
+                    <p>Moçambique</p>
+                </div>
+                <div class="info-item">
+                    <h3>Contactos</h3>
+                    <p>Telefone: +258 84 123 4567</p>
+                    <p>Email: info@gastronomiamocambicana.co.mz</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 Gastronomia Moçambicana. Todos os direitos reservados.</p>
+        </div>
+    </footer>
+</body>
+</html>* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+:root {
+    --verde: #007849;
+    --preto: #000000;
+    --amarelo: #ffd100;
+    --vermelho: #ce1126;
+    --branco: #ffffff;
+    --cinza-claro: #f9f5eb;
+    --cinza-escuro: #333333;
+}
+
+body {
+    background-color: var(--cinza-claro);
+    color: var(--cinza-escuro);
+    line-height: 1.6;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* Header */
+header {
+    background: linear-gradient(135deg, var(--verde), var(--preto), var(--amarelo), var(--vermelho));
+    color: var(--branco);
+    padding: 1rem 0;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.2);
+    position: fixed;
+    width: 100%;
+    top: 0;
+    z-index: 1000;
+}
+
+header h1 {
+    text-align: center;
+    margin-bottom: 1rem;
+    font-size: 2.2rem;
+    text-shadow: 1px 1px 3px rgba(0,0,0,0.5);
+}
+
+nav {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 1rem;
+}
+
+nav a {
+    color: var(--branco);
+    text-decoration: none;
+    padding: 0.5rem 1.5rem;
+    border-radius: 25px;
+    transition: all 0.3s ease;
+    font-weight: 500;
+    border: 2px solid transparent;
+}
+
+nav a:hover, nav a.active {
+    background-color: rgba(255,255,255,0.2);
+    border-color: var(--branco);
+}
+
+/* Hero Section */
+.hero {
+    background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), 
+                url('https://images.unsplash.com/photo-1504674900247-0877df9cc836?ixlib=rb-4.0.3&auto=format&fit=crop&w=2070&q=80');
+    background-size: cover;
+    background-position: center;
+    color: var(--branco);
+    text-align: center;
+    padding: 150px 0 100px;
+    margin-top: 80px;
+}
+
+.hero h2 {
+    font-size: 3rem;
+    margin-bottom: 1rem;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+}
+
+.hero p {
+    font-size: 1.2rem;
+    margin-bottom: 2rem;
+    max-width: 600px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.btn {
+    display: inline-block;
+    background-color: var(--vermelho);
+    color: var(--branco);
+    padding: 12px 30px;
+    text-decoration: none;
+    border-radius: 25px;
+    font-weight: bold;
+    transition: all 0.3s ease;
+    border: 2px solid var(--vermelho);
+}
+
+.btn:hover {
+    background-color: transparent;
+    border-color: var(--branco);
+}
+
+/* Seções gerais */
+section {
+    padding: 80px 0;
+}
+
+h2 {
+    text-align: center;
+    color: var(--vermelho);
+    margin-bottom: 3rem;
+    font-size: 2.5rem;
+    position: relative;
+}
+
+h2::after {
+    content: '';
+    display: block;
+    width: 100px;
+    height: 3px;
+    background: linear-gradient(to right, var(--verde), var(--amarelo), var(--vermelho));
+    margin: 10px auto;
+}
+
+/* Destaques */
+.pratos-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
+    margin-top: 2rem;
+}
+
+.prato-card {
+    background: var(--branco);
+    padding: 2rem;
+    border-radius: 10px;
+    text-align: center;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    transition: transform 0.3s ease;
+    border-top: 4px solid var(--verde);
+}
+
+.prato-card:hover {
+    transform: translateY(-10px);
+}
+
+.prato-card h3 {
+    color: var(--verde);
+    margin-bottom: 1rem;
+    font-size: 1.5rem;
+}
+
+.preco {
+    display: inline-block;
+    background-color: var(--amarelo);
+    color: var(--preto);
+    padding: 0.5rem 1rem;
+    border-radius: 20px;
+    font-weight: bold;
+    margin-top: 1rem;
+}
+
+/* Info Section */
+.info-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 2rem;
+}
+
+.info-item {
+    background: var(--branco);
+    padding: 2rem;
+    border-radius: 10px;
+    text-align: center;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+.info-item h3 {
+    color: var(--verde);
+    margin-bottom: 1rem;
+}
+
+/* Menu Page */
+.menu-category {
+    margin-bottom: 3rem;
+}
+
+.menu-items {
+    display: grid;
+    gap: 1rem;
+}
+
+.menu-item {
+    background: var(--branco);
+    padding: 1.5rem;
+    border-radius: 8px;
+    display: flex;
+    justify-content: between;
+    align-items: center;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    border-left: 4px solid var(--verde);
+}
+
+.menu-item h4 {
+    color: var(--verde);
+    flex: 1;
+}
+
+.preco-menu {
+    background-color: var(--amarelo);
+    color: var(--preto);
+    padding: 0.5rem 1rem;
+    border-radius: 20px;
+    font-weight: bold;
+}
+
+/* Formulário de Reservas */
+.form-container {
+    max-width: 600px;
+    margin: 0 auto;
+    background: var(--branco);
+    padding: 3rem;
+    border-radius: 10px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+}
+
+.form-group {
+    margin-bottom: 1.5rem;
+}
+
+label {
+    display: block;
+    margin-bottom: 0.5rem;
+    color: var(--verde);
+    font-weight: 500;
+}
+
+input, select, textarea {
+    width: 100%;
+    padding: 12px;
+    border: 2px solid #ddd;
+    border-radius: 8px;
+    font-size: 1rem;
+    transition: border-color 0.3s ease;
+}
+
+input:focus, select:focus, textarea:focus {
+    outline: none;
+    border-color: var(--amarelo);
+}
+
+/* Equipe */
+.equipe-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 2rem;
+}
+
+.membro-equipe {
+    background: var(--branco);
+    padding: 2rem;
+    border-radius: 10px;
+    text-align: center;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    transition: transform 0.3s ease;
+}
+
+.membro-equipe:hover {
+    transform: translateY(-5px);
+}
+
+.membro-equipe h3 {
+    color: var(--verde);
+    margin-bottom: 0.5rem;
+}
+
+.membro-equipe p {
+    color: var(--cinza-escuro);
+    font-style: italic;
+}
+
+/* História */
+.historia-content {
+    background: var(--branco);
+    padding: 3rem;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    line-height: 1.8;
+}
+
+.historia-content p {
+    margin-bottom: 1.5rem;
+    text-align: justify;
+}
+
+/* Footer */
+footer {
+    background-color: var(--preto);
+    color: var(--branco);
+    text-align: center;
+    padding: 2rem 0;
+}
+
+/* Responsividade */
+@media (max-width: 768px) {
+    header h1 {
+        font-size: 1.8rem;
+    }
+    
+    nav {
+        flex-direction: column;
+        align-items: center;
+    }
+    
+    nav a {
+        width: 200px;
+        text-align: center;
+    }
+    
+    .hero h2 {
+        font-size: 2rem;
+    }
+    
+    section {
+        padding: 60px 0;
+    }
+    
+    .form-container {
+        padding: 2rem;
+    }
+    
+    .menu-item {
+        flex-direction: column;
+        text-align: center;
+        gap: 1rem;
+    }
+} <!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menu - Gastronomia Moçambicana</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1>Restaurante Gastronomia Moçambicana</h1>
+            <nav>
+                <a href="index.html">Início</a>
+                <a href="menu.html" class="active">Menu</a>
+                <a href="reservas.html">Reservas</a>
+                <a href="historia.html">História</a>
+                <a href="equipe.html">Equipe</a>
+            </nav>
+        </div>
+    </header>
+
+    <section style="margin-top: 120px;">
+        <div class="container">
+            <h2>Nosso Menu</h2>
+            
+            <div class="menu-category">
+                <h3>Pratos Principais</h3>
+                <div class="menu-items">
+                    <div class="menu-item">
+                        <h4>Matapa</h4>
+                        <p>Prato tradicional com folhas de mandioca, camarão e amendoim</p>
+                        <span class="preco-menu">300 MZN</span>
+                    </div>
+                    <div class="menu-item">
+                        <h4>Frango à Zambeziana</h4>
+                        <p>Frango grelhado com molho de limão e alho</p>
+                        <span class="preco-menu">450 MZN</span>
+                    </div>
+                    <div class="menu-item">
+                        <h4>Camarão Grelhado</h4>
+                        <p>Camarões frescos grelhados com especiarias</p>
+                        <span class="preco-menu">600 MZN</span>
+                    </div>
+                    <div class="menu-item">
+                        <h4>Caril de Amendoim</h4>
+                        <p>Caril cremoso com amendoim e frango</p>
+                        <span class="preco-menu">350 MZN</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="menu-category">
+                <h3>Pratos do Mar</h3>
+                <div class="menu-items">
+                    <div class="menu-item">
+                        <h4>Moqueca de Peixe</h4>
+                        <p>Peixe cozido com leite de coco e especiarias</p>
+                        <span class="preco-menu">550 MZN</span>
+                    </div>
+                    <div class="menu-item">
+                        <h4>Lagosta Grelhada</h4>
+                        <p>Lagosta fresca grelhada com manteiga de alho</p>
+                        <span class="preco-menu">850 MZN</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="menu-category">
+                <h3>Acompanhamentos</h3>
+                <div class="menu-items">
+                    <div class="menu-item">
+                        <h4>Xima</h4>
+                        <p>Massa de milho tradicional</p>
+                        <span class="preco-menu">80 MZN</span>
+                    </div>
+                    <div class="menu-item">
+                        <h4>Arroz de Coco</h4>
+                        <p>Arroz cozido com leite de coco</p>
+                        <span class="preco-menu">100 MZN</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 Gastronomia Moçambicana. Todos os direitos reservados.</p>
+        </div>
+    </footer>
+</body>
+</html>
